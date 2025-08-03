@@ -1,0 +1,155 @@
+:root {
+    --cor-primaria: rgb(237, 235, 234);
+    --cor-segundaria: rgb(251, 251, 251);
+    --cor-escuro: rgb(0, 0, 0);
+    --cor-texto: rgb(255, 255, 255);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-segundaria);
+}
+
+.card-header {
+    width: auto;
+    height: 30rem;
+    background: var(--cor-primaria);
+    border-radius: 3rem;
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 2rem;
+    padding-right: 2.5rem;
+}
+
+a {
+    margin-top: 0.2rem;
+    gap: 1rem;
+    text-decoration: none;
+    color: var(--cor-escuro);
+}
+
+.links-esquerda {
+    margin-top: 1rem;
+}
+
+.bnt-redes {
+    margin-top: 1rem;
+    width: 7rem;
+    height: 1.9rem;
+    border: solid 1px;
+    border-radius: 5rem;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1.9rem;
+    color: inherit;
+}
+
+.bnt-redes:hover {
+    background-color: var(--cor-escuro);
+    color: var(--cor-texto);
+}
+
+.area-apresentacao {
+    display: flex;
+    margin-top: 9rem;
+    flex-direction: column;
+    height: 18.75rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.ft-perfil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    margin-top: 5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.sobre-mim {
+    margin: 0.7rem;
+    justify-content: center;
+}
+
+.area-ferramentas {
+    margin-top: 2rem;
+    width: auto;
+    height: 1rem;
+    background: var(--cor-segundaria);
+    border-radius: 3rem;
+}
+
+.img-ferramentas {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    align-items: center;
+    gap: 5rem;
+}
+
+.card-ferramentas h2 {
+    padding-top: 1.5rem;
+    ;
+    text-align: center;
+}
+
+.img-html,
+.img-css,
+.img-jv,
+.img-type,
+.img-python,
+.img-java {
+    width: 6rem;
+    height: 6rem;
+}
+
+.card-sobre {
+    margin-top: 2rem;
+    width: auto;
+    height: 20rem;
+    background: var(--cor-primaria);
+    border-top-right-radius: 3rem;
+    border-top-left-radius: 3rem;
+}
+
+.card-sobre h1 {
+    padding-top: 1.5rem;
+    text-align: center;
+}
+
+.texto-sobre {
+    padding-top: 1.5rem;
+    padding-right: 20rem;
+    padding-left: 20rem;
+    text-align: justify;
+}
+
+footer {
+    margin-bottom: 0 0 0 0%;
+    padding-top: 0.7rem;
+    height: 2rem;
+    background: var(--cor-escuro);
+    color: var(--cor-texto);
+    text-align: center;
+}

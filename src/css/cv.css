@@ -1,0 +1,93 @@
+:root {
+    --cor-primaria: rgb(237, 235, 234);
+    --cor-segundaria: rgb(251, 251, 251);
+    --cor-escuro: rgb(0, 0, 0);
+    --cor-texto: rgb(255, 255, 255);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria)
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 2rem;
+    padding-right: 2.5rem;
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 2rem;
+    padding-right: 2.5rem;
+}
+
+a {
+    margin-top: 0.2rem;
+    gap: 1rem;
+    text-decoration: none;
+    color: var(--cor-escuro);
+}
+
+.links-esquerda {
+    margin-top: 1rem;
+}
+
+.bnt-redes {
+    margin-top: 1rem;
+    width: 7rem;
+    height: 1.9rem;
+    border: solid 1px;
+    border-radius: 5rem;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1.9rem;
+    color: inherit;
+}
+
+.bnt-redes:hover {
+    background-color: var(--cor-escuro);
+    color: var(--cor-texto);
+}
+
+.card-contener {
+    margin: 5rem auto;
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+    width: 40rem;
+    background: var(--cor-segundaria);
+    border-radius: 1rem;
+
+}
+
+.card-form {
+    margin-top: 1rem;
+    padding-left: 1rem;
+    text-align: left;
+}
+
+hr {
+    margin-top: 1rem;
+    padding-right: 1rem;
+}
+
+footer {
+    padding-top: 0.7rem;
+    height: 2rem;
+    background: var(--cor-escuro);
+    color: var(--cor-texto);
+    text-align: center;
+}
